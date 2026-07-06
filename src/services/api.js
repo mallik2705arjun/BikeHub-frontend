@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api"
+  baseURL: "https://bikehub-backend-9u6h.onrender.com/api",
 });
 
 export const fetchBikes = (params) => API.get("/bikes", { params });
