@@ -1,0 +1,238 @@
+.compare-page {
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.compare-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.compare-header h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.header-icon {
+  color: var(--primary-color);
+}
+
+.compare-table-container {
+  overflow-x: auto;
+  padding: 0;
+  border-radius: 16px;
+}
+
+.compare-table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+}
+
+.compare-table th, 
+.compare-table td {
+  padding: 20px;
+  border-bottom: 1px solid var(--card-border);
+  border-right: 1px solid var(--card-border);
+}
+
+.compare-table th:last-child,
+.compare-table td:last-child {
+  border-right: none;
+}
+
+.compare-table th {
+  background-color: rgba(255, 255, 255, 0.05); /* Subtle highlight for black/dark cards */
+  vertical-align: top;
+  font-weight: normal;
+  text-align: left;
+}
+
+.spec-label-header {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--card-text);
+  padding-top: 20px;
+}
+
+.compare-col-header {
+  width: 28%;
+}
+
+/* Compare card inside header */
+.compare-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 10px;
+}
+
+.remove-btn {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: rgba(239, 68, 68, 0.1);
+  color: var(--danger-color);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.remove-btn:hover {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.card-img {
+  width: 100%;
+  height: 120px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 14px;
+  background-color: var(--bg-color);
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-brand {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--primary-color);
+  margin-bottom: 4px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--card-text);
+  margin-bottom: 6px;
+}
+
+.compare-card .rating {
+  font-size: 12px;
+  color: var(--accent-color);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star-icon {
+  font-size: 11px;
+}
+
+/* Add Vehicle Placeholder */
+.add-vehicle-placeholder {
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.add-btn {
+  background: none;
+  border: 2px dashed rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.6);
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.add-btn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.add-btn svg {
+  font-size: 24px;
+}
+
+/* Selector Dropdown */
+.selector-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+  padding: 12px 0;
+  text-align: left;
+  max-height: 220px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  padding: 0 16px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dropdown-list {
+  overflow-y: auto;
+  flex: 1;
+}
+
+.dropdown-item {
+  padding: 10px 16px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.dropdown-item .item-price {
+  font-weight: 700;
+}
+
+/* Spec Rows Styling */
+.spec-name {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+}
+
+.spec-val {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--card-text);
+}
